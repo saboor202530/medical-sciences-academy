@@ -2,124 +2,117 @@
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#102c46">
-<meta name="description" content="آموزشگاه علوم طبی؛ آموزش علوم اساسی و کلینیکی طب به زبان دری همراه با اصطلاحات انگلیسی.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="آموزشگاه علوم طبی؛ آموزش علوم طبی به زبان دری با اصطلاحات انگلیسی، درس‌ها، نکات کلینیکی و آزمون‌های آموزشی.">
+<meta name="theme-color" content="#102a43">
 <title>آموزشگاه علوم طبی | Medical Sciences Academy</title>
 <style>
-:root{--navy:#102c46;--blue:#176b87;--teal:#1c9a91;--ink:#172b3a;--muted:#647887;--bg:#f3f7fa;--line:#e1eaf0;--white:#fff;--gold:#e9b65b}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8}
-a{color:inherit;text-decoration:none}.container{width:min(1120px,92%);margin:auto}
-header{background:rgba(16,44,70,.97);color:white;position:sticky;top:0;z-index:20;box-shadow:0 5px 20px #0c24351c}
-.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:800}.logo{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,var(--teal),#68c6bd);display:grid;place-items:center;font-size:22px}
-.brand small{display:block;font-size:10px;color:#b8d3df;letter-spacing:.7px;direction:ltr;text-align:right}
-nav{display:flex;gap:22px;font-size:13px;color:#e1edf3}nav a:hover{color:#76ddd1}
-.menu{display:none;border:1px solid #527086;background:transparent;color:white;border-radius:9px;padding:7px 11px;font-size:20px}
-.hero{background:radial-gradient(circle at 15% 15%,#236b7b 0,transparent 33%),linear-gradient(120deg,#102c46,#164b65);color:white;padding:76px 0 66px;overflow:hidden}
-.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:34px}
-.eyebrow{display:inline-block;color:#a9eee4;border:1px solid #4e9c9b;padding:4px 12px;border-radius:30px;font-size:12px}
-h1{font-size:clamp(30px,5vw,51px);line-height:1.35;margin:17px 0 12px}
-.hero p{color:#d4e5ed;max-width:620px;margin:0 0 24px}
-.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-block;border:0;border-radius:11px;padding:11px 19px;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
-.primary{background:var(--teal);color:white}.secondary{border:1px solid #7599aa;color:white;background:#ffffff0c}
-.hero-card{background:#ffffff12;border:1px solid #ffffff2b;border-radius:24px;padding:23px;backdrop-filter:blur(5px)}
-.hero-card .cross{font-size:72px;text-align:center;color:#8de2d6;line-height:1.4}
-.hero-card h3{text-align:center;margin:0}.hero-card p{text-align:center;font-size:12px;margin:3px 0 0}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
-.stat{background:#ffffff12;border-radius:12px;padding:10px;text-align:center}.stat b{display:block;font-size:19px;color:#9be6db}.stat span{font-size:11px;color:#d3e5ec}
-section{padding:62px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:24px}
-.kicker{color:var(--teal);font-size:12px;font-weight:bold}.section-head h2{margin:2px 0;font-size:27px}.section-head p{margin:0;color:var(--muted);font-size:13px}
-.searchbox{display:flex;gap:8px;background:white;border:1px solid var(--line);border-radius:12px;padding:8px;max-width:360px;width:100%}
-.searchbox input{border:0;outline:0;min-width:0;flex:1;font:inherit;font-size:13px}
-.subjects{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
-.subject{background:white;border:1px solid var(--line);border-radius:16px;padding:18px;transition:.2s;min-height:145px}
-.subject:hover{transform:translateY(-4px);box-shadow:0 12px 28px #173d5414;border-color:#b8d9df}
-.subject .ico{width:42px;height:42px;border-radius:12px;background:#e7f5f3;display:grid;place-items:center;font-size:21px;margin-bottom:9px}
-.subject h3{font-size:16px;margin:0}.subject small{color:var(--muted);direction:ltr;display:block;text-align:right;font-size:11px}
-.subject p{font-size:11px;color:var(--muted);margin:6px 0 0}
-.light{background:#eaf2f6}
-.features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.feature{background:white;border:1px solid var(--line);border-radius:15px;padding:20px}
-.feature b{display:block;margin:6px 0}.feature p{font-size:12px;color:var(--muted);margin:0}
-.lessons{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
-.lesson{background:white;border:1px solid var(--line);border-radius:15px;overflow:hidden}
-.lesson-top{background:linear-gradient(120deg,#dff2ef,#e5eff8);padding:19px;font-size:28px}
-.lesson-body{padding:15px}.lesson-body small{color:var(--teal);font-size:11px}.lesson-body h3{margin:4px 0;font-size:16px}.lesson-body p{font-size:12px;color:var(--muted);margin:0 0 12px}
-.text-btn{border:0;background:none;color:var(--blue);font:inherit;font-weight:bold;cursor:pointer;padding:0}
-.quiz{background:var(--navy);color:white;border-radius:22px;padding:26px;display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center}
-.quiz p{color:#c6d9e3;font-size:13px}.quiz-box{background:white;color:var(--ink);padding:18px;border-radius:15px}
-.quiz-box h3{font-size:15px;margin:0 0 12px}.option{display:block;border:1px solid var(--line);border-radius:9px;padding:8px 10px;margin:7px 0;font-size:13px;cursor:pointer}
-.option input{margin-left:8px}.feedback{font-size:12px;margin-top:8px;color:var(--teal);font-weight:bold}
-footer{background:#0b2033;color:#d9e7ee;padding:38px 0 20px}
-.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:25px}
-footer p,footer a{font-size:12px;color:#a9c0cc}footer h3{font-size:15px;color:white}
-.copyright{border-top:1px solid #284052;margin-top:25px;padding-top:15px;font-size:11px;color:#8ca7b5}
-.notice{font-size:11px;color:#6b7d88;background:#fff8e8;border:1px solid #f1dfb7;padding:12px;border-radius:10px;margin-top:20px}
-.empty{display:none;color:var(--muted);font-size:13px;padding:15px}
-@media(max-width:800px){.hero-grid{grid-template-columns:1fr}.hero-card{display:none}.subjects{grid-template-columns:repeat(2,1fr)}.lessons{grid-template-columns:repeat(2,1fr)}nav{display:none;position:absolute;top:72px;right:0;left:0;background:var(--navy);padding:15px 4%;flex-direction:column;align-items:stretch;gap:10px}.nav.open nav{display:flex}.menu{display:block}.features{grid-template-columns:1fr 1fr}.quiz{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:480px){.hero{padding:53px 0}.section-head{align-items:stretch;flex-direction:column}.searchbox{max-width:none}.subjects{gap:10px}.subject{padding:13px;min-height:138px}.lessons{grid-template-columns:1fr}.features{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr}section{padding:45px 0}}
+:root{--navy:#102a43;--blue:#176b87;--teal:#1aa6a0;--pale:#eef7f7;--ink:#203040;--muted:#627487;--line:#dce6eb;--white:#fff;--gold:#f4b942}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#f5f8fb;color:var(--ink);line-height:1.9}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}.top{background:var(--navy);color:#fff;padding:12px 5%;display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}.brand{font-weight:800;font-size:1.1rem}.brand small{display:block;font-size:.72rem;color:#b9dce5;font-weight:400;direction:ltr;text-align:right}
+nav{display:flex;gap:8px;flex-wrap:wrap}nav a{padding:7px 11px;border-radius:9px;color:#eaf5f7;font-size:.9rem}nav a:hover,nav a.active{background:#ffffff20}
+.hero{background:linear-gradient(120deg,#102a43,#176b87 65%,#1aa6a0);color:white;padding:55px 5% 48px}.hero-inner{max-width:1100px;margin:auto;display:grid;grid-template-columns:1.5fr 1fr;gap:28px;align-items:center}.eyebrow{color:#aee8e1;font-size:.9rem}.hero h1{font-size:clamp(1.8rem,4vw,3rem);line-height:1.45;margin:8px 0}.hero p{color:#e2f2f5;max-width:650px}.hero-card{background:#ffffff14;border:1px solid #ffffff30;border-radius:20px;padding:22px}.hero-card strong{font-size:1.15rem}.hero-card ul{padding-right:20px;margin-bottom:0}.btn{display:inline-block;border:0;border-radius:10px;padding:10px 17px;background:var(--teal);color:#fff;font-weight:700;margin:6px 4px 0 0}.btn.secondary{background:#fff;color:var(--navy)}.container{max-width:1100px;margin:auto;padding:30px 5%}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;flex-wrap:wrap;margin-bottom:18px}.section-head h2{margin:0;color:var(--navy);font-size:1.55rem}.section-head p{margin:3px 0;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.subject{background:#fff;border:1px solid var(--line);border-radius:16px;padding:17px;box-shadow:0 5px 18px #102a4308}.subject .num{width:37px;height:37px;border-radius:11px;background:var(--pale);color:var(--blue);display:grid;place-items:center;font-weight:800}.subject h3{margin:9px 0 2px;color:var(--navy);font-size:1.05rem}.subject p{font-size:.88rem;color:var(--muted);margin:0}.subject.current{border:2px solid var(--teal);background:#fbffff}.subject .status{font-size:.75rem;color:var(--blue);font-weight:700}
+.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;margin:18px 0;box-shadow:0 5px 20px #102a4308}.anatomy-layout{display:grid;grid-template-columns:290px 1fr;gap:18px;align-items:start}.side-list{position:sticky;top:15px;background:#fff;border:1px solid var(--line);border-radius:15px;padding:12px}.side-list h3{margin:4px 8px 10px;color:var(--navy)}.chapter-btn{display:block;width:100%;text-align:right;border:0;background:transparent;padding:9px 10px;border-radius:9px;color:var(--ink);font-size:.9rem}.chapter-btn:hover,.chapter-btn.active{background:var(--pale);color:var(--blue);font-weight:700}.lesson h2{color:var(--navy);margin-top:0}.lesson h3{color:var(--blue);margin-bottom:5px}.lesson p{margin-top:5px}.term{direction:ltr;unicode-bidi:isolate;display:inline-block;color:#145d78;font-weight:700}.callout{border-right:4px solid var(--teal);background:#effafa;padding:12px 15px;border-radius:9px;margin:15px 0}.clinical{border-right-color:var(--gold);background:#fff9e9}.points{padding-right:22px}.points li{margin:5px 0}.quiz-question{border-top:1px solid var(--line);padding:14px 0}.quiz-question:first-child{border-top:0}.option{display:block;background:#f5f8fb;border:1px solid var(--line);padding:8px 11px;border-radius:9px;margin:7px 0}.option input{margin-left:8px}.feedback{font-weight:700;margin-top:10px}.search{width:min(100%,330px);padding:11px 13px;border:1px solid var(--line);border-radius:10px;font:inherit}.muted{color:var(--muted)}.footer{background:var(--navy);color:#dcebf0;padding:25px 5%;text-align:center;margin-top:30px}.footer small{color:#a9c4cf}.notice{font-size:.86rem;color:var(--muted);background:#f0f4f7;padding:12px;border-radius:10px}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.hero-inner{grid-template-columns:1fr}.anatomy-layout{grid-template-columns:1fr}.side-list{position:static}.top{align-items:flex-start}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.container{padding:23px 4%}.hero{padding:38px 5%}.top{padding:12px 4%}nav a{font-size:.82rem;padding:6px 8px}}
 </style>
 </head>
 <body>
-<header><div class="container nav" id="nav">
- <a class="brand" href="#home"><span class="logo">✚</span><span>آموزشگاه علوم طبی<small>MEDICAL SCIENCES ACADEMY</small></span></a>
- <nav><a href="#home">صفحهٔ اصلی</a><a href="#subjects">مضامین</a><a href="#lessons">درس‌ها</a><a href="#quiz">آزمون</a><a href="#about">درباره ما</a></nav>
- <button class="menu" onclick="document.getElementById('nav').classList.toggle('open')" aria-label="باز کردن منو">☰</button>
-</div></header>
+<header class="top">
+  <div class="brand">آموزشگاه علوم طبی <small>MEDICAL SCIENCES ACADEMY</small></div>
+  <nav>
+    <a href="#home">صفحه اصلی</a><a href="#subjects">مضامین</a><a href="#anatomy">اناتومی</a><a href="#quiz">آزمون</a><a href="#about">درباره ما</a>
+  </nav>
+</header>
+<section class="hero" id="home">
+ <div class="hero-inner">
+  <div>
+   <div class="eyebrow">یادگیری علمی، گام‌به‌گام و کاربردی</div>
+   <h1>دانش طبی را عمیق‌تر بیاموزید</h1>
+   <p>مرجع آموزشی برای محصلین علوم طبی؛ با تشریح به زبان دری، اصطلاحات تخصصی انگلیسی، نکات کلینیکی و پرسش‌های تمرینی.</p>
+   <a class="btn secondary" href="#subjects">مشاهده مضامین</a><a class="btn" href="#anatomy">شروع اناتومی</a>
+  </div>
+  <div class="hero-card"><strong>در این آموزشگاه چه می‌یابید؟</strong><ul><li>درس‌های فصل‌بندی‌شده</li><li>اصطلاحات دری و انگلیسی</li><li>نکات کلینیکی و امتحانی</li><li>آزمون‌های چهارگزینه‌ای</li></ul></div>
+ </div>
+</section>
 <main>
-<section class="hero" id="home"><div class="container hero-grid">
- <div><span class="eyebrow">یادگیری علمی • آموزش دو زبانه</span>
- <h1>دانش طبی،<br>آیندهٔ بهتر</h1>
- <p>محیطی برای یادگیری علوم اساسی و کلینیکی طب؛ با توضیحات روشن به زبان دری، اصطلاحات تخصصی انگلیسی و تمرین‌های آموزشی.</p>
- <div class="actions"><a class="btn primary" href="#subjects">مشاهدهٔ مضامین</a><a class="btn secondary" href="#quiz">شروع آزمون نمونه</a></div>
- <div class="stats"><div class="stat"><b>۰۸</b><span>شاخهٔ آموزشی</span></div><div class="stat"><b>۲</b><span>زبان آموزشی</span></div><div class="stat"><b>۲۴/۷</b><span>دسترسی آنلاین</span></div></div></div>
- <div class="hero-card"><div class="cross">✚</div><h3>MEDICAL SCIENCES</h3><p>Learn • Understand • Apply</p></div>
-</div></section>
-<section id="subjects"><div class="container">
- <div class="section-head"><div><span class="kicker">ACADEMIC PROGRAMS</span><h2>مضامین آموزشی</h2><p>شاخهٔ مورد نظر خود را انتخاب کنید.</p></div>
- <div class="searchbox"><input id="search" type="search" placeholder="جست‌وجوی مضمون..." aria-label="جست‌وجوی مضمون"><span>⌕</span></div></div>
- <div class="subjects" id="subjectGrid">
- <a class="subject" data-search="آناتومی anatomy" href="#lessons"><div class="ico">🦴</div><h3>آناتومی</h3><small>Anatomy</small><p>ساختار و اجزای بدن انسان</p></a>
- <a class="subject" data-search="فیزیولوژی physiology" href="#lessons"><div class="ico">❤️</div><h3>فیزیولوژی</h3><small>Physiology</small><p>عملکرد طبیعی دستگاه‌های بدن</p></a>
- <a class="subject" data-search="بیوشیمی biochemistry" href="#lessons"><div class="ico">🧪</div><h3>بیوشیمی</h3><small>Biochemistry</small><p>فرایندهای کیمیاوی در بدن</p></a>
- <a class="subject" data-search="هستولوژی histology" href="#lessons"><div class="ico">🔬</div><h3>هستولوژی</h3><small>Histology</small><p>ساختار میکروسکوپی انساج</p></a>
- <a class="subject" data-search="پتالوژی pathology" href="#lessons"><div class="ico">🧫</div><h3>پتالوژی</h3><small>Pathology</small><p>علل و میکانیزم بیماری‌ها</p></a>
- <a class="subject" data-search="فارماکولوژی pharmacology" href="#lessons"><div class="ico">💊</div><h3>فارماکولوژی</h3><small>Pharmacology</small><p>داروها و اثرات آن‌ها</p></a>
- <a class="subject" data-search="میکروبیولوژی microbiology" href="#lessons"><div class="ico">🦠</div><h3>میکروبیولوژی</h3><small>Microbiology</small><p>باکتری‌ها، ویروس‌ها و قارچ‌ها</p></a>
- <a class="subject" data-search="هماتولوژی hematology" href="#lessons"><div class="ico">🩸</div><h3>هماتولوژی</h3><small>Hematology</small><p>خون و اختلالات آن</p></a>
- </div><div class="empty" id="empty">مضمونی با این نام پیدا نشد.</div>
-</div></section>
-<section class="light" id="about"><div class="container"><div class="section-head"><div><span class="kicker">OUR APPROACH</span><h2>روش آموزش ما</h2><p>یادگیری مفهومی همراه با کاربردهای کلینیکی.</p></div></div>
- <div class="features">
- <div class="feature"><span>📘</span><b>تشریح به زبان دری</b><p>توضیحات منظم و قابل فهم همراه با اصطلاحات علمی انگلیسی.</p></div>
- <div class="feature"><span>🩺</span><b>ارتباط با کلینیک</b><p>توجه به اهمیت عملی موضوعات و مثال‌های آموزشی کلینیکی.</p></div>
- <div class="feature"><span>📝</span><b>آمادگی امتحان</b><p>نکات کلیدی، مرور مطالب و تمرین پرسش‌های چهارگزینه‌ای.</p></div>
- </div></div></section>
-<section id="lessons"><div class="container"><div class="section-head"><div><span class="kicker">FEATURED LESSONS</span><h2>درس‌های نمونه</h2><p>این بخش با افزودن درس‌های واقعی تکمیل می‌شود.</p></div></div>
- <div class="lessons">
- <article class="lesson"><div class="lesson-top">🩸</div><div class="lesson-body"><small>HEMATOLOGY</small><h3>مقدمه‌ای بر هماتولوژی</h3><p>آشنایی با اجزای خون و وظایف عمومی آن‌ها.</p><button class="text-btn" onclick="alert('محتوای این درس به‌زودی اضافه می‌شود.')">مشاهدهٔ درس ←</button></div></article>
- <article class="lesson"><div class="lesson-top">❤️</div><div class="lesson-body"><small>PHYSIOLOGY</small><h3>فیزیولوژی قلب</h3><p>آشنایی مقدماتی با فعالیت الکتریکی و پمپ قلب.</p><button class="text-btn" onclick="alert('محتوای این درس به‌زودی اضافه می‌شود.')">مشاهدهٔ درس ←</button></div></article>
- <article class="lesson"><div class="lesson-top">💊</div><div class="lesson-body"><small>PHARMACOLOGY</small><h3>مفاهیم ابتدایی فارماکولوژی</h3><p>تعریف دارو، دوز و مسیرهای تجویز.</p><button class="text-btn" onclick="alert('محتوای این درس به‌زودی اضافه می‌شود.')">مشاهدهٔ درس ←</button></div></article>
- </div></div></section>
-<section class="light" id="quiz"><div class="container"><div class="quiz">
- <div><span class="eyebrow">QUICK KNOWLEDGE CHECK</span><h2>آزمون کوتاه طبی</h2><p>برای نمونه، یک پرسش چهارگزینه‌ای را پاسخ دهید. بانک کامل آزمون‌ها در مرحلهٔ بعد ساخته خواهد شد.</p></div>
- <div class="quiz-box"><h3>کدام حجرات وظیفهٔ اصلی انتقال اکسیجن را دارند؟</h3>
- <label class="option"><input type="radio" name="q1" value="a"> لکوسایت‌ها (Leukocytes)</label>
- <label class="option"><input type="radio" name="q1" value="b"> اریتروسایت‌ها (Erythrocytes)</label>
- <label class="option"><input type="radio" name="q1" value="c"> ترومبوسایت‌ها (Thrombocytes)</label>
- <button class="btn primary" onclick="checkAnswer()">بررسی پاسخ</button><div class="feedback" id="feedback" aria-live="polite"></div>
- </div></div></div></section>
+<section class="container" id="subjects">
+ <div class="section-head"><div><h2>مضامین علوم طبی</h2><p>ساختار آموزشی هشت مضمون اساسی</p></div><input class="search" id="subjectSearch" placeholder="جستجوی مضمون..." aria-label="جستجوی مضمون"></div>
+ <div class="grid" id="subjectGrid">
+  <article class="subject current"><div class="num">۰۱</div><h3>Anatomy</h3><p>اناتومی — ساختمان بدن انسان</p><div class="status">بخش نخست آمادهٔ مطالعه</div></article>
+  <article class="subject"><div class="num">۰۲</div><h3>Physiology</h3><p>فیزیولوژی — وظایف و عملکرد بدن</p><div class="status">در حال آماده‌سازی</div></article>
+  <article class="subject"><div class="num">۰۳</div><h3>Biochemistry</h3><p>بیوشیمی — واکنش‌های کیمیاوی بدن</p><div class="status">در حال آماده‌سازی</div></article>
+  <article class="subject"><div class="num">۰۴</div><h3>Histology</h3><p>هستولوژی — ساختمان میکروسکوپی انساج</p><div class="status">در حال آماده‌سازی</div></article>
+  <article class="subject"><div class="num">۰۵</div><h3>Pathology</h3><p>پتالوژی — اساسات امراض</p><div class="status">در حال آماده‌سازی</div></article>
+  <article class="subject"><div class="num">۰۶</div><h3>Pharmacology</h3><p>فارماکولوژی — علم ادویه</p><div class="status">در حال آماده‌سازی</div></article>
+  <article class="subject"><div class="num">۰۷</div><h3>Microbiology</h3><p>مایکروبیولوژی — میکروب‌ها و عفونت‌ها</p><div class="status">در حال آماده‌سازی</div></article>
+  <article class="subject"><div class="num">۰۸</div><h3>Hematology</h3><p>هماتولوژی — علم خون</p><div class="status">در حال آماده‌سازی</div></article>
+ </div>
+</section>
+<section class="container" id="anatomy">
+ <div class="section-head"><div><h2>بخش اناتومی | Anatomy</h2><p>آموزش مقدماتی ساختمان بدن انسان</p></div><span class="muted">سطح: محصل طب</span></div>
+ <div class="anatomy-layout">
+  <aside class="side-list"><h3>فهرست درس‌ها</h3>
+   <button class="chapter-btn active" data-lesson="0">۱. مقدمه و تعریف اناتومی</button>
+   <button class="chapter-btn" data-lesson="1">۲. سطوح و جهات تشریحی</button>
+   <button class="chapter-btn" data-lesson="2">۳. وضعیت تشریحی بدن</button>
+   <button class="chapter-btn" data-lesson="3">۴. حجره، انساج و اعضا</button>
+   <button class="chapter-btn" data-lesson="4">۵. دستگاه اسکلتی</button>
+   <button class="chapter-btn" data-lesson="5">۶. دستگاه عضلی</button>
+   <button class="chapter-btn" data-lesson="6">۷. دستگاه عصبی</button>
+   <button class="chapter-btn" data-lesson="7">۸. دستگاه قلبی‌وعایی</button>
+  </aside>
+  <article class="panel lesson" id="lessonContent" aria-live="polite"></article>
+ </div>
+</section>
+<section class="container" id="quiz">
+ <div class="section-head"><div><h2>آزمون کوتاه اناتومی</h2><p>دانش خود را با پرسش‌های مقدماتی بسنجید.</p></div></div>
+ <div class="panel">
+  <form id="quizForm">
+   <div class="quiz-question"><strong>۱. کدام صفحه بدن را به بخش قدامی و خلفی تقسیم می‌کند؟</strong>
+    <label class="option"><input type="radio" name="q1" value="a"> صفحه سهمی (Sagittal)</label>
+    <label class="option"><input type="radio" name="q1" value="b"> صفحه تاجی (Coronal)</label>
+    <label class="option"><input type="radio" name="q1" value="c"> صفحه عرضی (Transverse)</label>
+   </div>
+   <div class="quiz-question"><strong>۲. اصطلاح Proximal به چه معناست؟</strong>
+    <label class="option"><input type="radio" name="q2" value="a"> دورتر از تنه یا نقطه اتصال</label>
+    <label class="option"><input type="radio" name="q2" value="b"> نزدیک‌تر به تنه یا نقطه اتصال</label>
+    <label class="option"><input type="radio" name="q2" value="c"> به طرف پشت بدن</label>
+   </div>
+   <div class="quiz-question"><strong>۳. کدام مورد سطح سازمان‌یافتگی بالاتر از انساج است؟</strong>
+    <label class="option"><input type="radio" name="q3" value="a"> حجره</label>
+    <label class="option"><input type="radio" name="q3" value="b"> مالیکول</label>
+    <label class="option"><input type="radio" name="q3" value="c"> عضو</label>
+   </div>
+   <button class="btn" type="submit">بررسی پاسخ‌ها</button>
+   <button class="btn" type="reset" style="background:#627487">پاک‌کردن پاسخ‌ها</button>
+   <div class="feedback" id="quizResult" aria-live="polite"></div>
+  </form>
+ </div>
+</section>
+<section class="container" id="about">
+ <div class="panel"><h2 style="color:var(--navy);margin-top:0">درباره آموزشگاه</h2><p>آموزشگاه علوم طبی با هدف کمک به یادگیری منظم و قابل فهم علوم طبی برای محصلین ایجاد شده است. محتوای آموزشی به زبان دری تهیه می‌شود و اصطلاحات تخصصی انگلیسی نیز برای آشنایی با منابع علمی حفظ می‌گردد.</p><div class="notice">یادآوری: این وب‌سایت برای آموزش و مطالعه است و جایگزین تشخیص، مشوره یا تداوی توسط متخصص صحی نمی‌باشد. مطالب طبی باید با منابع معتبر و رهنمودهای به‌روز تطبیق داده شوند.</div></div>
+</section>
 </main>
-<footer><div class="container"><div class="footer-grid">
- <div><h3>آموزشگاه علوم طبی</h3><p>پلتفرم آموزشی برای محصلین طب، با تمرکز بر یادگیری علمی به زبان دری و انگلیسی.</p></div>
- <div><h3>دسترسی سریع</h3><p><a href="#subjects">مضامین آموزشی</a></p><p><a href="#lessons">درس‌های نمونه</a></p><p><a href="#quiz">آزمون نمونه</a></p></div>
- <div><h3>ارتباط با ما</h3><p>راه‌های تماس و شبکه‌های اجتماعی پس از تعیین معلومات رسمی آموزشگاه اضافه می‌شود.</p></div>
- </div><div class="notice">یادآوری علمی: محتوای این وب‌سایت برای آموزش است و جایگزین تشخیص، مشوره یا تداوی توسط متخصص صحی نیست.</div>
- <div class="copyright">© 2026 Medical Sciences Academy — تمامی حقوق محفوظ است.</div></div></footer>
+<footer class="footer">آموزشگاه علوم طبی <br><small>Medical Sciences Academy · آموزش برای فهم بهتر علوم طبی</small></footer>
 <script>
-const search=document.getElementById('search');
-search.addEventListener('input',()=>{let q=search.value.trim().toLowerCase(),shown=0;document.querySelectorAll('.subject').forEach(el=>{let ok=el.dataset.search.toLowerCase().includes(q);el.style.display=ok?'':'none';if(ok)shown++});document.getElementById('empty').style.display=shown?'none':'block'});
-function checkAnswer(){const selected=document.querySelector('input[name="q1"]:checked');const f=document.getElementById('feedback');if(!selected){f.textContent='لطفاً یک گزینه را انتخاب کنید.';return}f.textContent=selected.value==='b'?'آفرین! پاسخ درست است. اریتروسایت‌ها به کمک هموگلوبین اکسیجن را انتقال می‌دهند.':'پاسخ درست: اریتروسایت‌ها (Erythrocytes) هستند.'}
+const lessons = [
+{title:"درس اول: مقدمه و تعریف اناتومی", en:"Introduction to Anatomy",body:`<h3>تعریف اناتومی (Anatomy)</h3><p>اناتومی شاخه‌ای از علوم طبی است که ساختمان، شکل، موقعیت و ارتباط بخش‌های مختلف بدن انسان را مطالعه می‌کند. این علم به ما می‌آموزد که اعضا در کجا قرار دارند، از چه اجزایی ساخته شده‌اند و با ساختارهای مجاور چه رابطه‌ای دارند.</p><h3>شاخه‌های مهم اناتومی</h3><ul class="points"><li><b>Gross Anatomy:</b> مطالعه ساختارهایی که با چشم غیرمسلح دیده می‌شوند.</li><li><b>Microscopic Anatomy:</b> مطالعه ساختارهای کوچک با میکروسکوپ؛ شامل Histology و Cytology.</li><li><b>Developmental Anatomy:</b> بررسی رشد و تکامل بدن از مرحله جنینی تا بلوغ.</li><li><b>Clinical/Applied Anatomy:</b> ارتباط ساختمان بدن با معاینه، تشخیص و مداخلات طبی.</li></ul><div class="callout"><b>نکته مهم:</b> اناتومی منطقه‌ای (Regional) بدن را به نواحی مانند سر، گردن، قفسه سینه و شکم تقسیم می‌کند؛ اناتومی دستگاهی (Systemic) بدن را بر اساس دستگاه‌ها مطالعه می‌کند.</div><h3>اهمیت کلینیکی</h3><p>دانستن موقعیت اعضا برای معاینه فزیکی، تفسیر تصاویر رادیولوژی، جراحی و انجام تزریقات ضروری است. برای مثال، شناخت مسیر عصب‌ها و رگ‌ها خطر آسیب هنگام اقدامات طبی را کاهش می‌دهد.</p>`},
+{title:"درس دوم: سطوح و جهات تشریحی",en:"Anatomical Planes and Directional Terms",body:`<h3>صفحات تشریحی (Anatomical Planes)</h3><ul class="points"><li><b>Sagittal plane:</b> بدن را به بخش راست و چپ تقسیم می‌کند. صفحه‌ای که از خط وسط بگذرد Median/Midsagittal نام دارد.</li><li><b>Coronal/Frontal plane:</b> بدن را به بخش قدامی (Anterior) و خلفی (Posterior) تقسیم می‌کند.</li><li><b>Transverse/Horizontal plane:</b> بدن را به بخش فوقانی (Superior) و تحتانی (Inferior) تقسیم می‌کند.</li></ul><h3>اصطلاحات جهتی</h3><ul class="points"><li><b>Superior:</b> بالاتر یا به طرف سر؛ <b>Inferior:</b> پایین‌تر یا به طرف پا.</li><li><b>Anterior:</b> قدامی/جلو؛ <b>Posterior:</b> خلفی/عقب.</li><li><b>Medial:</b> نزدیک خط وسط؛ <b>Lateral:</b> دور از خط وسط.</li><li><b>Proximal:</b> نزدیک‌تر به تنه یا مبدأ اندام؛ <b>Distal:</b> دورتر از آن.</li><li><b>Superficial:</b> سطحی؛ <b>Deep:</b> عمقی.</li></ul><div class="callout clinical"><b>مثال کلینیکی:</b> در اندام فوقانی، آرنج نسبت به مچ دست Proximal است؛ اما نسبت به شانه Distal می‌باشد.</div>`},
+{title:"درس سوم: وضعیت تشریحی بدن",en:"Anatomical Position",body:`<h3>وضعیت تشریحی (Anatomical Position)</h3><p>برای توصیف دقیق موقعیت اعضا، در اناتومی یک وضعیت معیار استفاده می‌شود: فرد ایستاده، سر و چشم‌ها رو به جلو، دست‌ها در دو طرف بدن، کف دست‌ها رو به جلو و پاها کنار هم یا اندکی جدا قرار دارند.</p><ul class="points"><li>جهات راست و چپ همیشه از دید شخصی است که در وضعیت تشریحی توصیف می‌شود، نه از دید مشاهده‌کننده.</li><li>اصطلاحات Anterior و Posterior حتی اگر شخص دراز کشیده باشد، بر اساس وضعیت معیار تعریف می‌شوند.</li></ul><div class="callout"><b>نکته امتحانی:</b> در وضعیت تشریحی، شست دست در سمت Lateral و انگشت کوچک در سمت Medial قرار دارد.</div>`},
+{title:"درس چهارم: حجره، انساج و اعضا",en:"Cells, Tissues and Organs",body:`<h3>سطوح سازمان‌یافتگی بدن</h3><p>بدن انسان از سطوحی تشکیل شده که از کوچک به بزرگ مرتب می‌شوند:</p><ol class="points"><li><b>Chemical level:</b> اتم‌ها و مالیکول‌ها.</li><li><b>Cellular level:</b> حجره؛ واحد اساسی ساختمانی و وظیفوی حیات.</li><li><b>Tissue level:</b> گروهی از حجرات مشابه که وظیفه مشترک دارند.</li><li><b>Organ level:</b> عضو؛ ترکیب چند نوع نسج برای اجرای وظیفه مشخص.</li><li><b>Organ system:</b> دستگاه؛ مجموعه اعضای همکار.</li><li><b>Organism:</b> ارگانیسم کامل انسان.</li></ol><h3>چهار نوع اصلی نسج</h3><ul class="points"><li><b>Epithelial tissue:</b> نسج پوششی و غدوی.</li><li><b>Connective tissue:</b> نسج رابط؛ مانند استخوان، غضروف و خون.</li><li><b>Muscle tissue:</b> نسج عضلی برای ایجاد حرکت.</li><li><b>Nervous tissue:</b> نسج عصبی برای دریافت و انتقال پیام.</li></ul>`},
+{title:"درس پنجم: دستگاه اسکلتی",en:"Skeletal System",body:`<h3>وظایف دستگاه اسکلتی (Skeletal System)</h3><ul class="points"><li>حمایت و شکل‌دهی بدن.</li><li>محافظت از اعضای حیاتی؛ مانند محافظت جمجمه از مغز.</li><li>کمک به حرکت با همکاری عضلات و مفاصل.</li><li>تولید حجرات خون در مغز استخوان سرخ (Red Bone Marrow).</li><li>ذخیره مواد معدنی مانند کلسیم و فاسفورس.</li></ul><h3>تقسیم‌بندی اسکلیت</h3><p>اسکلیت محوری (Axial Skeleton) شامل جمجمه، ستون فقرات و قفسه سینه است. اسکلیت ضمیمه‌ای (Appendicular Skeleton) شامل استخوان‌های اندام‌ها و کمربندهای شانه‌ای و لگنی می‌باشد.</p><div class="callout clinical"><b>ارتباط کلینیکی:</b> شکستگی (Fracture) زمانی رخ می‌دهد که پیوستگی استخوان از بین برود. ارزیابی عصب‌ها، رگ‌ها و خون‌رسانی اندام در کنار بررسی استخوان اهمیت دارد.</div>`},
+{title:"درس ششم: دستگاه عضلی",en:"Muscular System",body:`<h3>انواع نسج عضلی</h3><ul class="points"><li><b>Skeletal muscle:</b> عضله اسکلتی؛ مخطط و عمدتاً ارادی، متصل به استخوان‌ها.</li><li><b>Cardiac muscle:</b> عضله قلبی؛ مخطط و غیرارادی، مخصوص قلب.</li><li><b>Smooth muscle:</b> عضله صاف؛ غیرمخطط و غیرارادی، در دیواره احشا و رگ‌ها.</li></ul><h3>اصطلاحات حرکتی</h3><p><b>Flexion</b> خم‌کردن و کاهش زاویه مفصل؛ <b>Extension</b> بازکردن و افزایش زاویه؛ <b>Abduction</b> دورکردن از خط وسط؛ <b>Adduction</b> نزدیک‌کردن به خط وسط است.</p><div class="callout"><b>نکته:</b> عضلات معمولاً از راه تاندون‌ها (Tendons) به استخوان متصل می‌شوند؛ رباط‌ها (Ligaments) استخوان را به استخوان وصل می‌کنند.</div>`},
+{title:"درس هفتم: دستگاه عصبی",en:"Nervous System",body:`<h3>تقسیم‌بندی دستگاه عصبی</h3><ul class="points"><li><b>Central Nervous System (CNS):</b> دستگاه عصبی مرکزی؛ مغز و نخاع.</li><li><b>Peripheral Nervous System (PNS):</b> دستگاه عصبی محیطی؛ عصب‌ها و گره‌های عصبی خارج از CNS.</li><li><b>Somatic nervous system:</b> بخش مرتبط با حس‌های آگاهانه و کنترل عضلات اسکلتی.</li><li><b>Autonomic nervous system:</b> تنظیم فعالیت‌های غیرارادی؛ شامل Sympathetic و Parasympathetic.</li></ul><p>واحد وظیفوی اساسی دستگاه عصبی Neuron یا نیورون است. نیورون پیام‌ها را دریافت، پردازش و انتقال می‌کند.</p><div class="callout clinical"><b>ارتباط کلینیکی:</b> آسیب نخاع می‌تواند باعث اختلال حرکتی، حسی یا هر دو در نواحی پایین‌تر از سطح آسیب شود؛ نوع و شدت علایم به محل و وسعت ضایعه بستگی دارد.</div>`},
+{title:"درس هشتم: دستگاه قلبی‌وعایی",en:"Cardiovascular System",body:`<h3>اجزای اصلی</h3><ul class="points"><li>قلب (Heart): پمپ عضلی که خون را به گردش درمی‌آورد.</li><li>شریان‌ها (Arteries): خون را از قلب دور می‌کنند.</li><li>وریدها (Veins): خون را به قلب برمی‌گردانند.</li><li>مویرگ‌ها (Capillaries): محل اصلی تبادله گازها، مواد غذایی و مواد زاید میان خون و انساج.</li></ul><h3>دو مسیر عمده گردش خون</h3><p><b>Pulmonary circulation:</b> گردش ریوی، خون را میان قلب و شش‌ها انتقال می‌دهد. <b>Systemic circulation:</b> گردش عمومی، خون را میان قلب و سایر انساج بدن جابه‌جا می‌کند.</p><div class="callout clinical"><b>نکته کلینیکی:</b> شریان ریوی خون کم‌اکسیجن را از بطن راست به شش‌ها می‌برد؛ بنابراین نام شریان و ورید بر اساس جهت حرکت خون نسبت به قلب تعیین می‌شود، نه مقدار اکسیجن آن.</div>`}
+];
+const lessonContent=document.getElementById('lessonContent');
+const chapterButtons=[...document.querySelectorAll('.chapter-btn')];
+function showLesson(i){const l=lessons[i];lessonContent.innerHTML=`<div class="muted">${l.en}</div><h2>${l.title}</h2>${l.body}<p class="notice">این درس یک متن آموزشی مقدماتی است. برای مطالعه عمیق‌تر، آن را با اطلس اناتومی و کتاب درسی معتبر مقایسه کنید.</p>`;chapterButtons.forEach((b,n)=>b.classList.toggle('active',n===i));}
+chapterButtons.forEach(b=>b.addEventListener('click',()=>showLesson(Number(b.dataset.lesson))));
+showLesson(0);
+document.getElementById('quizForm').addEventListener('submit',e=>{e.preventDefault();const answers={q1:'b',q2:'b',q3:'c'};let score=0;for(const [q,a] of Object.entries(answers)){const chosen=document.querySelector(`input[name="${q}"]:checked`);if(chosen&&chosen.value===a)score++;}const result=document.getElementById('quizResult');result.textContent=`نتیجه شما: ${score} از ۳ پاسخ درست است.`;result.style.color=score===3?'#13795b':'#176b87';});
+document.getElementById('subjectSearch').addEventListener('input',e=>{const term=e.target.value.toLowerCase();document.querySelectorAll('#subjectGrid .subject').forEach(card=>{card.style.display=card.innerText.toLowerCase().includes(term)?'':'none';});});
 </script>
-</body></html>
+</body>
+</html>
