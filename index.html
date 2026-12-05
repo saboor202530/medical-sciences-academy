@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102c46">
+<meta name="description" content="آموزشگاه علوم طبی؛ آموزش علوم اساسی و کلینیکی طب به زبان دری همراه با اصطلاحات انگلیسی.">
+<title>آموزشگاه علوم طبی | Medical Sciences Academy</title>
+<style>
+:root{--navy:#102c46;--blue:#176b87;--teal:#1c9a91;--ink:#172b3a;--muted:#647887;--bg:#f3f7fa;--line:#e1eaf0;--white:#fff;--gold:#e9b65b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8}
+a{color:inherit;text-decoration:none}.container{width:min(1120px,92%);margin:auto}
+header{background:rgba(16,44,70,.97);color:white;position:sticky;top:0;z-index:20;box-shadow:0 5px 20px #0c24351c}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800}.logo{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,var(--teal),#68c6bd);display:grid;place-items:center;font-size:22px}
+.brand small{display:block;font-size:10px;color:#b8d3df;letter-spacing:.7px;direction:ltr;text-align:right}
+nav{display:flex;gap:22px;font-size:13px;color:#e1edf3}nav a:hover{color:#76ddd1}
+.menu{display:none;border:1px solid #527086;background:transparent;color:white;border-radius:9px;padding:7px 11px;font-size:20px}
+.hero{background:radial-gradient(circle at 15% 15%,#236b7b 0,transparent 33%),linear-gradient(120deg,#102c46,#164b65);color:white;padding:76px 0 66px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:34px}
+.eyebrow{display:inline-block;color:#a9eee4;border:1px solid #4e9c9b;padding:4px 12px;border-radius:30px;font-size:12px}
+h1{font-size:clamp(30px,5vw,51px);line-height:1.35;margin:17px 0 12px}
+.hero p{color:#d4e5ed;max-width:620px;margin:0 0 24px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-block;border:0;border-radius:11px;padding:11px 19px;font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+.primary{background:var(--teal);color:white}.secondary{border:1px solid #7599aa;color:white;background:#ffffff0c}
+.hero-card{background:#ffffff12;border:1px solid #ffffff2b;border-radius:24px;padding:23px;backdrop-filter:blur(5px)}
+.hero-card .cross{font-size:72px;text-align:center;color:#8de2d6;line-height:1.4}
+.hero-card h3{text-align:center;margin:0}.hero-card p{text-align:center;font-size:12px;margin:3px 0 0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
+.stat{background:#ffffff12;border-radius:12px;padding:10px;text-align:center}.stat b{display:block;font-size:19px;color:#9be6db}.stat span{font-size:11px;color:#d3e5ec}
+section{padding:62px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:24px}
+.kicker{color:var(--teal);font-size:12px;font-weight:bold}.section-head h2{margin:2px 0;font-size:27px}.section-head p{margin:0;color:var(--muted);font-size:13px}
+.searchbox{display:flex;gap:8px;background:white;border:1px solid var(--line);border-radius:12px;padding:8px;max-width:360px;width:100%}
+.searchbox input{border:0;outline:0;min-width:0;flex:1;font:inherit;font-size:13px}
+.subjects{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+.subject{background:white;border:1px solid var(--line);border-radius:16px;padding:18px;transition:.2s;min-height:145px}
+.subject:hover{transform:translateY(-4px);box-shadow:0 12px 28px #173d5414;border-color:#b8d9df}
+.subject .ico{width:42px;height:42px;border-radius:12px;background:#e7f5f3;display:grid;place-items:center;font-size:21px;margin-bottom:9px}
+.subject h3{font-size:16px;margin:0}.subject small{color:var(--muted);direction:ltr;display:block;text-align:right;font-size:11px}
+.subject p{font-size:11px;color:var(--muted);margin:6px 0 0}
+.light{background:#eaf2f6}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.feature{background:white;border:1px solid var(--line);border-radius:15px;padding:20px}
+.feature b{display:block;margin:6px 0}.feature p{font-size:12px;color:var(--muted);margin:0}
+.lessons{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.lesson{background:white;border:1px solid var(--line);border-radius:15px;overflow:hidden}
+.lesson-top{background:linear-gradient(120deg,#dff2ef,#e5eff8);padding:19px;font-size:28px}
+.lesson-body{padding:15px}.lesson-body small{color:var(--teal);font-size:11px}.lesson-body h3{margin:4px 0;font-size:16px}.lesson-body p{font-size:12px;color:var(--muted);margin:0 0 12px}
+.text-btn{border:0;background:none;color:var(--blue);font:inherit;font-weight:bold;cursor:pointer;padding:0}
+.quiz{background:var(--navy);color:white;border-radius:22px;padding:26px;display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center}
+.quiz p{color:#c6d9e3;font-size:13px}.quiz-box{background:white;color:var(--ink);padding:18px;border-radius:15px}
+.quiz-box h3{font-size:15px;margin:0 0 12px}.option{display:block;border:1px solid var(--line);border-radius:9px;padding:8px 10px;margin:7px 0;font-size:13px;cursor:pointer}
+.option input{margin-left:8px}.feedback{font-size:12px;margin-top:8px;color:var(--teal);font-weight:bold}
+footer{background:#0b2033;color:#d9e7ee;padding:38px 0 20px}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:25px}
+footer p,footer a{font-size:12px;color:#a9c0cc}footer h3{font-size:15px;color:white}
+.copyright{border-top:1px solid #284052;margin-top:25px;padding-top:15px;font-size:11px;color:#8ca7b5}
+.notice{font-size:11px;color:#6b7d88;background:#fff8e8;border:1px solid #f1dfb7;padding:12px;border-radius:10px;margin-top:20px}
+.empty{display:none;color:var(--muted);font-size:13px;padding:15px}
+@media(max-width:800px){.hero-grid{grid-template-columns:1fr}.hero-card{display:none}.subjects{grid-template-columns:repeat(2,1fr)}.lessons{grid-template-columns:repeat(2,1fr)}nav{display:none;position:absolute;top:72px;right:0;left:0;background:var(--navy);padding:15px 4%;flex-direction:column;align-items:stretch;gap:10px}.nav.open nav{display:flex}.menu{display:block}.features{grid-template-columns:1fr 1fr}.quiz{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.hero{padding:53px 0}.section-head{align-items:stretch;flex-direction:column}.searchbox{max-width:none}.subjects{gap:10px}.subject{padding:13px;min-height:138px}.lessons{grid-template-columns:1fr}.features{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr}section{padding:45px 0}}
+</style>
+</head>
+<body>
+<header><div class="container nav" id="nav">
+ <a class="brand" href="#home"><span class="logo">✚</span><span>آموزشگاه علوم طبی<small>MEDICAL SCIENCES ACADEMY</small></span></a>
+ <nav><a href="#home">صفحهٔ اصلی</a><a href="#subjects">مضامین</a><a href="#lessons">درس‌ها</a><a href="#quiz">آزمون</a><a href="#about">درباره ما</a></nav>
+ <button class="menu" onclick="document.getElementById('nav').classList.toggle('open')" aria-label="باز کردن منو">☰</button>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="container hero-grid">
+ <div><span class="eyebrow">یادگیری علمی • آموزش دو زبانه</span>
+ <h1>دانش طبی،<br>آیندهٔ بهتر</h1>
+ <p>محیطی برای یادگیری علوم اساسی و کلینیکی طب؛ با توضیحات روشن به زبان دری، اصطلاحات تخصصی انگلیسی و تمرین‌های آموزشی.</p>
+ <div class="actions"><a class="btn primary" href="#subjects">مشاهدهٔ مضامین</a><a class="btn secondary" href="#quiz">شروع آزمون نمونه</a></div>
+ <div class="stats"><div class="stat"><b>۰۸</b><span>شاخهٔ آموزشی</span></div><div class="stat"><b>۲</b><span>زبان آموزشی</span></div><div class="stat"><b>۲۴/۷</b><span>دسترسی آنلاین</span></div></div></div>
+ <div class="hero-card"><div class="cross">✚</div><h3>MEDICAL SCIENCES</h3><p>Learn • Understand • Apply</p></div>
+</div></section>
+<section id="subjects"><div class="container">
+ <div class="section-head"><div><span class="kicker">ACADEMIC PROGRAMS</span><h2>مضامین آموزشی</h2><p>شاخهٔ مورد نظر خود را انتخاب کنید.</p></div>
+ <div class="searchbox"><input id="search" type="search" placeholder="جست‌وجوی مضمون..." aria-label="جست‌وجوی مضمون"><span>⌕</span></div></div>
+ <div class="subjects" id="subjectGrid">
+ <a class="subject" data-search="آناتومی anatomy" href="#lessons"><div class="ico">🦴</div><h3>آناتومی</h3><small>Anatomy</small><p>ساختار و اجزای بدن انسان</p></a>
+ <a class="subject" data-search="فیزیولوژی physiology" href="#lessons"><div class="ico">❤️</div><h3>فیزیولوژی</h3><small>Physiology</small><p>عملکرد طبیعی دستگاه‌های بدن</p></a>
+ <a class="subject" data-search="بیوشیمی biochemistry" href="#lessons"><div class="ico">🧪</div><h3>بیوشیمی</h3><small>Biochemistry</small><p>فرایندهای کیمیاوی در بدن</p></a>
+ <a class="subject" data-search="هستولوژی histology" href="#lessons"><div class="ico">🔬</div><h3>هستولوژی</h3><small>Histology</small><p>ساختار میکروسکوپی انساج</p></a>
+ <a class="subject" data-search="پتالوژی pathology" href="#lessons"><div class="ico">🧫</div><h3>پتالوژی</h3><small>Pathology</small><p>علل و میکانیزم بیماری‌ها</p></a>
+ <a class="subject" data-search="فارماکولوژی pharmacology" href="#lessons"><div class="ico">💊</div><h3>فارماکولوژی</h3><small>Pharmacology</small><p>داروها و اثرات آن‌ها</p></a>
+ <a class="subject" data-search="میکروبیولوژی microbiology" href="#lessons"><div class="ico">🦠</div><h3>میکروبیولوژی</h3><small>Microbiology</small><p>باکتری‌ها، ویروس‌ها و قارچ‌ها</p></a>
+ <a class="subject" data-search="هماتولوژی hematology" href="#lessons"><div class="ico">🩸</div><h3>هماتولوژی</h3><small>Hematology</small><p>خون و اختلالات آن</p></a>
+ </div><div class="empty" id="empty">مضمونی با این نام پیدا نشد.</div>
+</div></section>
+<section class="light" id="about"><div class="container"><div class="section-head"><div><span class="kicker">OUR APPROACH</span><h2>روش آموزش ما</h2><p>یادگیری مفهومی همراه با کاربردهای کلینیکی.</p></div></div>
+ <div class="features">
+ <div class="feature"><span>📘</span><b>تشریح به زبان دری</b><p>توضیحات منظم و قابل فهم همراه با اصطلاحات علمی انگلیسی.</p></div>
+ <div class="feature"><span>🩺</span><b>ارتباط با کلینیک</b><p>توجه به اهمیت عملی موضوعات و مثال‌های آموزشی کلینیکی.</p></div>
+ <div class="feature"><span>📝</span><b>آمادگی امتحان</b><p>نکات کلیدی، مرور مطالب و تمرین پرسش‌های چهارگزینه‌ای.</p></div>
+ </div></div></section>
+<section id="lessons"><div class="container"><div class="section-head"><div><span class="kicker">FEATURED LESSONS</span><h2>درس‌های نمونه</h2><p>این بخش با افزودن درس‌های واقعی تکمیل می‌شود.</p></div></div>
+ <div class="lessons">
+ <article class="lesson"><div class="lesson-top">🩸</div><div class="lesson-body"><small>HEMATOLOGY</small><h3>مقدمه‌ای بر هماتولوژی</h3><p>آشنایی با اجزای خون و وظایف عمومی آن‌ها.</p><button class="text-btn" onclick="alert('محتوای این درس به‌زودی اضافه می‌شود.')">مشاهدهٔ درس ←</button></div></article>
+ <article class="lesson"><div class="lesson-top">❤️</div><div class="lesson-body"><small>PHYSIOLOGY</small><h3>فیزیولوژی قلب</h3><p>آشنایی مقدماتی با فعالیت الکتریکی و پمپ قلب.</p><button class="text-btn" onclick="alert('محتوای این درس به‌زودی اضافه می‌شود.')">مشاهدهٔ درس ←</button></div></article>
+ <article class="lesson"><div class="lesson-top">💊</div><div class="lesson-body"><small>PHARMACOLOGY</small><h3>مفاهیم ابتدایی فارماکولوژی</h3><p>تعریف دارو، دوز و مسیرهای تجویز.</p><button class="text-btn" onclick="alert('محتوای این درس به‌زودی اضافه می‌شود.')">مشاهدهٔ درس ←</button></div></article>
+ </div></div></section>
+<section class="light" id="quiz"><div class="container"><div class="quiz">
+ <div><span class="eyebrow">QUICK KNOWLEDGE CHECK</span><h2>آزمون کوتاه طبی</h2><p>برای نمونه، یک پرسش چهارگزینه‌ای را پاسخ دهید. بانک کامل آزمون‌ها در مرحلهٔ بعد ساخته خواهد شد.</p></div>
+ <div class="quiz-box"><h3>کدام حجرات وظیفهٔ اصلی انتقال اکسیجن را دارند؟</h3>
+ <label class="option"><input type="radio" name="q1" value="a"> لکوسایت‌ها (Leukocytes)</label>
+ <label class="option"><input type="radio" name="q1" value="b"> اریتروسایت‌ها (Erythrocytes)</label>
+ <label class="option"><input type="radio" name="q1" value="c"> ترومبوسایت‌ها (Thrombocytes)</label>
+ <button class="btn primary" onclick="checkAnswer()">بررسی پاسخ</button><div class="feedback" id="feedback" aria-live="polite"></div>
+ </div></div></div></section>
+</main>
+<footer><div class="container"><div class="footer-grid">
+ <div><h3>آموزشگاه علوم طبی</h3><p>پلتفرم آموزشی برای محصلین طب، با تمرکز بر یادگیری علمی به زبان دری و انگلیسی.</p></div>
+ <div><h3>دسترسی سریع</h3><p><a href="#subjects">مضامین آموزشی</a></p><p><a href="#lessons">درس‌های نمونه</a></p><p><a href="#quiz">آزمون نمونه</a></p></div>
+ <div><h3>ارتباط با ما</h3><p>راه‌های تماس و شبکه‌های اجتماعی پس از تعیین معلومات رسمی آموزشگاه اضافه می‌شود.</p></div>
+ </div><div class="notice">یادآوری علمی: محتوای این وب‌سایت برای آموزش است و جایگزین تشخیص، مشوره یا تداوی توسط متخصص صحی نیست.</div>
+ <div class="copyright">© 2026 Medical Sciences Academy — تمامی حقوق محفوظ است.</div></div></footer>
+<script>
+const search=document.getElementById('search');
+search.addEventListener('input',()=>{let q=search.value.trim().toLowerCase(),shown=0;document.querySelectorAll('.subject').forEach(el=>{let ok=el.dataset.search.toLowerCase().includes(q);el.style.display=ok?'':'none';if(ok)shown++});document.getElementById('empty').style.display=shown?'none':'block'});
+function checkAnswer(){const selected=document.querySelector('input[name="q1"]:checked');const f=document.getElementById('feedback');if(!selected){f.textContent='لطفاً یک گزینه را انتخاب کنید.';return}f.textContent=selected.value==='b'?'آفرین! پاسخ درست است. اریتروسایت‌ها به کمک هموگلوبین اکسیجن را انتقال می‌دهند.':'پاسخ درست: اریتروسایت‌ها (Erythrocytes) هستند.'}
+</script>
+</body></html>
